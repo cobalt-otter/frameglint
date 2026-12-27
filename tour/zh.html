@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111419">
+  <title>Frameglint · 快速上手</title>
+  <meta name="description" content="给录屏调整背景和画幅，遮住画面里的邮箱地址，再导出演示视频。">
+  <link rel="alternate" hreflang="en" href="./">
+  <link rel="alternate" hreflang="zh-Hans" href="zh.html">
+  <link rel="stylesheet" href="tour.css">
+  <script src="tour.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="kicker">
+      <span class="tour">快速上手</span>
+      <span class="category">录屏与剪辑</span>
+    </div>
+    <nav aria-label="语言">
+      <a lang="en" hreflang="en" href="./">English</a>
+      <span lang="zh-Hans" aria-current="page">简体中文</span>
+    </nav>
+  </header>
+
+  <main>
+    <div class="intro">
+      <div>
+        <h1>Frameglint</h1>
+        <p>给录屏调整背景和画幅，遮住画面里的邮箱地址，再导出演示视频。</p>
+      </div>
+      <a class="launch" href="../">打开应用 <span aria-hidden="true">→</span></a>
+    </div>
+
+    <div class="walkthrough">
+      <figure>
+        <div class="screen">
+          <video id="demo" width="1920" height="1080" poster="poster.jpg" src="demo.mp4"
+                 controls playsinline preload="none" aria-label="Frameglint · 快速上手">
+            <track kind="captions" srclang="en" label="English" src="en.vtt">
+            <track kind="captions" srclang="zh-Hans" label="简体中文" src="zh.vtt" default>
+          </video>
+          <img src="poster.jpg" width="1920" height="1080" alt="剪辑台中的 Orbit 营收图表，时间线上方显示放大的数据提示和字幕。" hidden>
+        </div>
+        <figcaption>
+          <span class="captions"><span aria-hidden="true">CC</span> 简体中文 · 英语</span>
+          <a href="poster.jpg">查看静帧 <span aria-hidden="true">↗</span></a>
+        </figcaption>
+        <p id="unavailable" class="message" tabindex="-1" role="status" hidden>视频无法播放。请参阅各步骤的文字说明。</p>
+        <p id="missing-track" class="message" role="status" hidden>部分字幕无法加载。每个步骤均附有文字说明。</p>
+      </figure>
+
+      <section aria-labelledby="chapters" data-play="从此处播放">
+        <div class="section-heading">
+          <h2 id="chapters">操作步骤</h2>
+          <span class="duration">0:16</span>
+        </div>
+        <ol role="list">
+          <li>
+            <h3 data-start="0.000"><span class="time">0:00</span> 预览录屏</h3>
+            <p>播放 <strong>Orbit walkthrough</strong> 示例。指针移到营收图表时，观察画面如何放大。</p>
+          </li>
+          <li>
+            <h3 data-start="4.414"><span class="time">0:04</span> 调整窗口外观</h3>
+            <p>在 <strong>Frame</strong> 中试用 <strong>Lagoon</strong> 背景。切换不同的画幅比例，比较图表周围的留白。</p>
+          </li>
+          <li>
+            <h3 data-start="8.439"><span class="time">0:08</span> 检查遮挡时段</h3>
+            <p>拖动播放头到客户列表，确认字幕按时出现，邮箱地址在画面里出现的整个时段都被遮住。</p>
+          </li>
+          <li>
+            <h3 data-start="11.372"><span class="time">0:11</span> 导出视频或静帧</h3>
+            <p>打开 <strong>Export</strong>，选择 <strong>WebM video</strong> 导出整段视频，或选择 <strong>PNG poster</strong> 保存当前帧，再设定输出尺寸。</p>
+          </li>
+        </ol>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>工程文件保留了原始录屏。分享成片前，请检查导出视频的画面和声音。</p>
+    <div>
+      <a href="https://github.com/cobalt-otter/frameglint">源代码</a>
+      <a href="https://github.com/cobalt-otter/frameglint/releases/tag/v0.1.0">下载 <span>v0.1.0</span></a>
+    </div>
+  </footer>
+</body>
+</html>
