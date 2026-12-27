@@ -1,0 +1,13 @@
+Frameglint bundles these fonts under the SIL Open Font License, version 1.1.
+The full notices are available alongside this file.
+
+Inter Variable (Latin) via @fontsource-variable/inter 6.0.0 — inter.txt
+IBM Plex Mono (Latin) via @fontsource/ibm-plex-mono 6.0.0 — ibm-plex-mono.txt
+
+Mediabunny 1.66.8 is bundled unmodified under the Mozilla Public License 2.0.
+The corresponding Source Code Form is available from
+https://github.com/Vanilagy/mediabunny/tree/4a470008c6ec73c0ae614d7446e84374f78770ac
+https://registry.npmjs.org/mediabunny/-/mediabunny-1.66.8.tgz
+
+See THIRD-PARTY-LICENSES.md at the root of the static distribution for the
+license texts of Mediabunny, Lucide, React, React DOM, Scheduler and Zod.
