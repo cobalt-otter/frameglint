@@ -2,7 +2,7 @@
 
 **A local-first screen recording studio for product demos.** Trim the setup, zoom in on a click, cover an email address and export a framed video. Everything runs in the browser. No account, uploads, analytics, remote fonts or cloud rendering.
 
-**[Open the studio](https://cobalt-otter.github.io/frameglint/)** · [Download offline HTML](https://github.com/cobalt-otter/frameglint/releases/latest/download/frameglint-0.1.0.html) · [简体中文](README.zh-CN.md) · [Contributing](CONTRIBUTING.md) · [MIT](LICENSE)
+**[Open the studio](https://cobalt-otter.github.io/frameglint/)** · [Watch the quick tour](https://cobalt-otter.github.io/frameglint/tour/) · [Download offline HTML](https://github.com/cobalt-otter/frameglint/releases/latest/download/frameglint-0.1.0.html) · [简体中文](README.zh-CN.md) · [Contributing](CONTRIBUTING.md) · [MIT](LICENSE)
 
 Start with **Orbit walkthrough**, an editable 12-second demo generated from vector shapes, text and a scripted cursor. Press **Space**, drag a purple zoom block, then choose **Export → WebM video**. No screen permission or media file is needed for the sample.
 

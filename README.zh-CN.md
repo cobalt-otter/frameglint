@@ -2,7 +2,7 @@
 
 **在浏览器本地制作产品演示视频。** 剪掉准备过程，放大点击位置，遮住邮箱地址，再给录屏加上背景和窗口边框。无需注册、上传文件或使用云端渲染。应用不接入分析服务，也不加载远程字体。
 
-**[立即试用](https://cobalt-otter.github.io/frameglint/)** · [下载离线单文件](https://github.com/cobalt-otter/frameglint/releases/latest/download/frameglint-0.1.0.html) · [English](README.md) · [贡献指南](CONTRIBUTING.md) · [MIT 许可](LICENSE)
+**[立即试用](https://cobalt-otter.github.io/frameglint/)** · [看分段演示](https://cobalt-otter.github.io/frameglint/tour/zh.html) · [下载离线单文件](https://github.com/cobalt-otter/frameglint/releases/latest/download/frameglint-0.1.0.html) · [English](README.md) · [贡献指南](CONTRIBUTING.md) · [MIT 许可](LICENSE)
 
 打开编辑器就能试用 **Orbit walkthrough**。这段 12 秒的可编辑示例由矢量图形、文字和预设的鼠标轨迹生成。按**空格键**播放，拖动紫色的缩放片段，再选择 **Export → WebM video**。试用示例无需提供视频文件或授权录屏。
 
